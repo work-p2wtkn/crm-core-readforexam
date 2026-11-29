@@ -136,6 +136,8 @@ TrashButton → ConfirmDialog → trashItem → RPC trash_item (ตั้ง del
 - ค้นหา: ชื่อ นามสกุล เบอร์ โซนที่ต้องการ + `client_phone_digits`
 - ตัวกรอง: สถานะ, ผู้ซื้อ/ผู้เช่า, โซน, นายหน้า (`assigned_agent_id`), ประเภททรัพย์, งบซื้อ/งบเช่า — อ่านด้วย `parseInquiryFilters` (`lib/inquiry-filters.ts`) ซึ่งรับเฉพาะค่าที่อยู่ในรายการที่กำหนด
 - สถานะแสดงด้วย `StatusBadge`
+- แสดงบรรทัด "พบ N รายการ" (นับจาก `count` ของ query) เหมือนหน้าอสังหาริมทรัพย์/เจ้าของ
+- วันที่เข้ามา (`date_in`) แสดงแบบไทยสั้นด้วย `thaiDate` จาก `lib/format.ts` เช่น "15 ก.ย. 2569" (เดิมแสดง `2026-09-15`)
 
 ### `inquiry-form.tsx` → `InquiryForm`
 - แท็บ **ข้อมูลลูกค้า** / **ความต้องการและหมายเหตุ**
